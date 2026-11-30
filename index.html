@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Mareeswari C – Passionate Web Design Student specializing in HTML, CSS, JavaScript and Frontend Development. Explore my projects, skills, and experience." />
+  <title>Mareeswari C | Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo" id="nav-logo-link">
+        <span class="logo-bracket">&lt;</span>Mars<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link" id="nav-about">About</a></li>
+        <li><a href="#skills" class="nav-link" id="nav-skills">Skills</a></li>
+        <li><a href="#education" class="nav-link" id="nav-education">Education</a></li>
+        <li><a href="#internship" class="nav-link" id="nav-internship">Experience</a></li>
+        <li><a href="#projects" class="nav-link" id="nav-projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" id="nav-contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <ul>
+      <li><a href="#about" class="mobile-link" id="mob-about">About</a></li>
+      <li><a href="#skills" class="mobile-link" id="mob-skills">Skills</a></li>
+      <li><a href="#education" class="mobile-link" id="mob-education">Education</a></li>
+      <li><a href="#internship" class="mobile-link" id="mob-internship">Experience</a></li>
+      <li><a href="#projects" class="mobile-link" id="mob-projects">Projects</a></li>
+      <li><a href="#contact" class="mobile-link" id="mob-contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-name" id="hero-name">
+        Hi, I'm <span class="gradient-text">Mareeswari C</span>
+      </h1>
+      <div class="hero-role">
+        <span class="role-prefix">I'm a </span>
+        <span class="typing-text" id="typing-text"></span>
+        <span class="cursor">|</span>
+      </div>
+      <p class="hero-bio" id="hero-bio">
+        Passionate web design student crafting responsive, user-friendly websites with clean designs. 
+        Eager to bring creativity and technical skills into a professional web design role.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#projects" class="btn btn-primary" id="hero-projects-btn">View My Work</a>
+        <a href="#contact" class="btn btn-secondary" id="hero-contact-btn">Get In Touch</a>
+      </div>
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">3+</span>
+          <span class="stat-label">Projects</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">2</span>
+          <span class="stat-label">Internships</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">5+</span>
+          <span class="stat-label">Tech Skills</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual" id="hero-visual">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <div class="avatar-initials">MC</div>
+          <div class="avatar-glow"></div>
+        </div>
+        <div class="orbit orbit-1"><div class="orbit-dot" data-skill="HTML"></div></div>
+        <div class="orbit orbit-2"><div class="orbit-dot" data-skill="CSS"></div></div>
+        <div class="orbit orbit-3"><div class="orbit-dot" data-skill="JS"></div></div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Who I Am</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p class="about-desc">
+            I'm <strong>Mareeswari C</strong>, a passionate B.Sc. Information Technology student at 
+            <strong>VHN Senthikumara Nadar College, Virudhunagar</strong>, with a strong focus on 
+            Frontend Web Development.
+          </p>
+          <p class="about-desc">
+            I love building beautiful, responsive, and user-friendly web experiences using 
+            <strong>HTML, CSS, and JavaScript</strong>. I'm currently exploring modern frameworks 
+            like <strong>React</strong> and diving deeper into full-stack development.
+          </p>
+          <p class="about-desc">
+            With hands-on internship experience at <strong>DCE Technologies</strong> and 
+            <strong>Hybrid AI Solution</strong>, I bring both creativity and technical discipline to 
+            every project I work on.
+          </p>
+          <div class="about-info-cards">
+            <div class="info-card" id="info-location">
+              <div class="info-icon">📍</div>
+              <div>
+                <span class="info-label">Location</span>
+                <span class="info-value">Aruppukottai, Tamil Nadu</span>
+              </div>
+            </div>
+            <div class="info-card" id="info-degree">
+              <div class="info-icon">🎓</div>
+              <div>
+                <span class="info-label">Degree</span>
+                <span class="info-value">B.Sc. Information Technology</span>
+              </div>
+            </div>
+            <div class="info-card" id="info-language">
+              <div class="info-icon">🌐</div>
+              <div>
+                <span class="info-label">Languages</span>
+                <span class="info-value">English, Tamil</span>
+              </div>
+            </div>
+            <div class="info-card" id="info-email-about">
+              <div class="info-icon">📧</div>
+              <div>
+                <span class="info-label">Email</span>
+                <span class="info-value">marrzz2421@gmail.com</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="about-highlights reveal">
+          <div class="highlight-card" id="highlight-frontend">
+            <div class="highlight-icon">🎨</div>
+            <h3>Frontend Design</h3>
+            <p>Crafting pixel-perfect, responsive interfaces that users love to interact with.</p>
+          </div>
+          <div class="highlight-card" id="highlight-code">
+            <div class="highlight-icon">💻</div>
+            <h3>Clean Code</h3>
+            <p>Writing structured, readable, and maintainable code following best practices.</p>
+          </div>
+          <div class="highlight-card" id="highlight-learn">
+            <div class="highlight-icon">🚀</div>
+            <h3>Always Learning</h3>
+            <p>Continuously exploring new technologies — currently diving into React & modern JS.</p>
+          </div>
+          <div class="highlight-card" id="highlight-db">
+            <div class="highlight-icon">🗄️</div>
+            <h3>Database Skills</h3>
+            <p>Comfortable working with SQL and PostgreSQL for data-driven applications.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What I Know</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category reveal" id="skills-tech">
+          <h3 class="skill-cat-title">Technical Skills</h3>
+          <div class="skill-bars">
+            <div class="skill-bar-item" id="skill-html">
+              <div class="skill-info">
+                <span class="skill-name">HTML5</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="90" style="--target-width: 90%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" id="skill-css">
+              <div class="skill-info">
+                <span class="skill-name">CSS3</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="85" style="--target-width: 85%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" id="skill-js">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="75" style="--target-width: 75%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" id="skill-sql">
+              <div class="skill-info">
+                <span class="skill-name">SQL / PostgreSQL</span>
+                <span class="skill-percent">70%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="70" style="--target-width: 70%"></div>
+              </div>
+            </div>
+            <div class="skill-bar-item" id="skill-php">
+              <div class="skill-info">
+                <span class="skill-name">PHP</span>
+                <span class="skill-percent">65%</span>
+              </div>
+              <div class="skill-track">
+                <div class="skill-fill" data-width="65" style="--target-width: 65%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="skill-category reveal" id="skills-interest">
+          <h3 class="skill-cat-title">Skills of Interest</h3>
+          <div class="interest-tags">
+            <div class="interest-tag" id="tag-frontend">
+              <span class="tag-icon">🎯</span> Frontend Web Development
+            </div>
+            <div class="interest-tag" id="tag-react">
+              <span class="tag-icon">⚛️</span> Modern JavaScript & React
+            </div>
+            <div class="interest-tag" id="tag-webpages">
+              <span class="tag-icon">🌐</span> Building Web Pages
+            </div>
+            <div class="interest-tag" id="tag-responsive">
+              <span class="tag-icon">📱</span> Responsive Design
+            </div>
+            <div class="interest-tag" id="tag-ux">
+              <span class="tag-icon">✨</span> UI/UX Design
+            </div>
+            <div class="interest-tag" id="tag-fullstack">
+              <span class="tag-icon">🛠️</span> Full Stack Development
+            </div>
+          </div>
+          <div class="tech-stack-visual" id="tech-stack-visual">
+            <h4>Tech Stack</h4>
+            <div class="tech-badges">
+              <div class="tech-badge" id="badge-html"><span>HTML</span></div>
+              <div class="tech-badge" id="badge-css"><span>CSS</span></div>
+              <div class="tech-badge" id="badge-js2"><span>JavaScript</span></div>
+              <div class="tech-badge" id="badge-php2"><span>PHP</span></div>
+              <div class="tech-badge" id="badge-sql2"><span>SQL</span></div>
+              <div class="tech-badge" id="badge-pg"><span>PostgreSQL</span></div>
+              <div class="tech-badge" id="badge-react"><span>React (Learning)</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section id="education" class="section education-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Education</h2>
+      </div>
+      <div class="timeline" id="education-timeline">
+
+        <div class="timeline-item reveal" id="edu-bsc">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-icon">🎓</div>
+              <div>
+                <span class="timeline-year">2022 – 2025</span>
+                <div class="timeline-badge badge-current">Current</div>
+              </div>
+            </div>
+            <h3 class="timeline-title">B.Sc. Information Technology</h3>
+            <p class="timeline-institute">VHN Senthikumara Nadar College, Virudhunagar</p>
+            <div class="timeline-score">
+              <span class="score-label">CGPA</span>
+              <span class="score-value">8.0 / 10</span>
+              <div class="score-bar"><div class="score-fill" style="width: 80%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" id="edu-hss">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-icon">📚</div>
+              <div>
+                <span class="timeline-year">2020 – 2022</span>
+              </div>
+            </div>
+            <h3 class="timeline-title">Higher Secondary School</h3>
+            <p class="timeline-institute">SBK Girls' Higher Secondary School, Aruppukottai</p>
+            <div class="timeline-score">
+              <span class="score-label">Percentage</span>
+              <span class="score-value">82.83%</span>
+              <div class="score-bar"><div class="score-fill" style="width: 82.83%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal" id="edu-ss">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-header">
+              <div class="timeline-icon">🏫</div>
+              <div>
+                <span class="timeline-year">2019 – 2020</span>
+              </div>
+            </div>
+            <h3 class="timeline-title">Secondary School (10th)</h3>
+            <p class="timeline-institute">SBK Girls' Higher Secondary School, Aruppukottai</p>
+            <div class="timeline-score">
+              <span class="score-label">Percentage</span>
+              <span class="score-value">74.00%</span>
+              <div class="score-bar"><div class="score-fill" style="width: 74%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience / Internship Section -->
+  <section id="internship" class="section experience-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Work Experience</span>
+        <h2 class="section-title">Internships</h2>
+      </div>
+      <div class="experience-grid" id="experience-grid">
+
+        <div class="experience-card reveal" id="exp-dce">
+          <div class="exp-glow"></div>
+          <div class="exp-header">
+            <div class="exp-icon">🖥️</div>
+            <div class="exp-badge">Web Design</div>
+          </div>
+          <h3 class="exp-title">Web Designer Intern</h3>
+          <p class="exp-company">DCE Technologies</p>
+          <p class="exp-desc">
+            Completed a certified internship focused on web design, gaining hands-on experience 
+            with creating responsive layouts, designing user interfaces, and implementing 
+            modern web design practices.
+          </p>
+          <div class="exp-tags">
+            <span class="exp-tag">HTML</span>
+            <span class="exp-tag">CSS</span>
+            <span class="exp-tag">UI Design</span>
+            <span class="exp-tag">Responsive</span>
+          </div>
+          <div class="exp-cert">
+            <span>🏆</span> Certified Internship
+          </div>
+        </div>
+
+        <div class="experience-card reveal" id="exp-hybrid">
+          <div class="exp-glow"></div>
+          <div class="exp-header">
+            <div class="exp-icon">🤖</div>
+            <div class="exp-badge">Full Stack</div>
+          </div>
+          <h3 class="exp-title">Full Stack Dev Intern</h3>
+          <p class="exp-company">Hybrid AI Solution</p>
+          <p class="exp-desc">
+            Worked as a Full Stack Development Intern, contributing to both frontend and backend 
+            development tasks. Gained experience with databases, server-side logic, and building 
+            complete web applications end-to-end.
+          </p>
+          <div class="exp-tags">
+            <span class="exp-tag">JavaScript</span>
+            <span class="exp-tag">PHP</span>
+            <span class="exp-tag">SQL</span>
+            <span class="exp-tag">Full Stack</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">My Work</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid" id="projects-grid">
+
+        <div class="project-card reveal featured" id="project-iccha">
+          <div class="project-glow"></div>
+          <div class="project-header">
+            <div class="project-number">01</div>
+            <div class="project-links">
+              <a href="https://www.icchafashion.com/" target="_blank" rel="noopener" class="project-link-btn" id="iccha-live-link" aria-label="View live Iccha Fashion website">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                Live Site
+              </a>
+            </div>
+          </div>
+          <div class="project-featured-tag">Featured Project ✨</div>
+          <h3 class="project-title">Iccha Fashion</h3>
+          <p class="project-subtitle">E-Commerce Website</p>
+          <p class="project-desc">
+            A fully functional e-commerce website for fashion products. Built with a focus on 
+            clean UI, smooth user experience, and responsive design across all devices. 
+            Features product listings, navigation, and a modern shopping interface.
+          </p>
+          <div class="project-tech">
+            <span class="tech-pill">HTML</span>
+            <span class="tech-pill">CSS</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">E-Commerce</span>
+          </div>
+          <div class="project-preview" id="project-preview-iccha">
+            <div class="preview-screen">
+              <div class="preview-bar">
+                <span></span><span></span><span></span>
+                <div class="preview-url">icchafashion.com</div>
+              </div>
+              <div class="preview-content">
+                <div class="preview-hero-block"></div>
+                <div class="preview-row">
+                  <div class="preview-card-sm"></div>
+                  <div class="preview-card-sm"></div>
+                  <div class="preview-card-sm"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <p class="projects-note reveal" id="projects-note">🚀 More projects coming soon — stay tuned!</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Let's Talk</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">I'm open to internships, collaborations, and exciting opportunities!</p>
+      </div>
+      <div class="contact-grid" id="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card" id="contact-email">
+            <div class="contact-icon">📧</div>
+            <div class="contact-detail">
+              <span class="contact-type">Email</span>
+              <a href="mailto:marrzz2421@gmail.com" class="contact-value">marrzz2421@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <div class="contact-detail">
+              <span class="contact-type">Phone</span>
+              <a href="tel:8608661287" class="contact-value">+91 8608661287</a>
+            </div>
+          </div>
+          <div class="contact-card" id="contact-location-card">
+            <div class="contact-icon">📍</div>
+            <div class="contact-detail">
+              <span class="contact-type">Location</span>
+              <span class="contact-value">Aruppukottai, Virudhunagar, Tamil Nadu</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal" id="contact-form-wrap">
+          <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="contact-name-input">Your Name</label>
+              <input type="text" id="contact-name-input" name="name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-email-input">Your Email</label>
+              <input type="email" id="contact-email-input" name="email" placeholder="john@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="contact-message-input">Message</label>
+              <textarea id="contact-message-input" name="message" rows="4" placeholder="Let's work together..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" id="submit-btn">
+              <span id="btn-text">Send Message 🚀</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>Mars<span class="logo-bracket">/&gt;</span>
+      </div>
+      <p class="footer-text">Designed & Built with ❤️ by <strong>Mareeswari C</strong></p>
+      <p class="footer-sub">© 2025 Mareeswari C. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
